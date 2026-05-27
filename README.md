@@ -1,6 +1,6 @@
-# Sistema de Medicao
+# Programa Medir Gastos de Agua
 
-Projeto Java para registrar medicoes de consumo de agua, calcular o valor proporcional da academia e gerar relatorios em PDF.
+Sistema em Java para medir gastos de agua, registrar leituras anteriores e atuais, calcular consumo proporcional da academia, incluir valores de agua, esgoto e taxa de lixo, salvar historico em CSV e gerar relatorios em PDF. Projeto criado para facilitar o controle mensal de despesas de consumo.
 
 ## Requisitos
 
