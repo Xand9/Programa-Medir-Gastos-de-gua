@@ -1,0 +1,7 @@
+bin/
+*.class
+
+# Arquivos gerados pela aplicacao
+historico_consumo.csv
+Relatorio_*.pdf
+
